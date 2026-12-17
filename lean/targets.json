@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001502-A7C6-PartitionProductPrimeDivisorCountTendsToInfinity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d8f4c64c015a72be5c0c4784f03bb8464a53a589ccee53fb65c6f7636909ef96",
+      "source": {
+        "revision": "6b7d8982f4f791608e0f02a5be0208b8ce1b01fa",
+        "path": "README.md",
+        "sha256": "3437dc4275b2d3236fb9706048b18e3eb72585e69625e7356d661f9688480dae",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 1106, first question, asking whether the count tends to infinity.",
+        "prior_credit": "Paul Erdős posed the question at Oberwolfach in 1986. Andrzej Schinzel proved divergence using the partition asymptotic and Robert Tijdeman's theorem. Erdős and Ivić give Schinzel's argument in Lemma 2. Schinzel and Wirsing obtained a logarithmic lower bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $k$, let $p(k)$ be the number of partitions of $k$. Let $F(n)$ be the number of distinct prime divisors of the following product.\n\n$$\n\\prod_{k=1}^{n} p(k)\n$$\n\nDoes $F(n)\\to\\infty$ as $n\\to\\infty$?",
+          "title": "Divergence of the distinct prime divisor count for products of partition numbers",
+          "value": "This target fixes the divergence of the distinct prime divisor count for products of the ordinary partition numbers. It gives an exact formal target for Schinzel's lemma."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，记 $p(k)$ 为 $k$ 的整数分拆数。记 $F(n)$ 为下列乘积的不同素因子个数。\n\n$$\n\\prod_{k=1}^{n} p(k)\n$$\n\n当 $n\\to\\infty$ 时，是否有 $F(n)\\to\\infty$？",
+          "title": "整数分拆数乘积的不同素因子个数是否趋于无穷",
+          "value": "该命题准确表述通常的整数分拆数乘积的不同素因子个数趋于无穷，并为申策尔的引理提供明确的形式化目标。"
+        }
+      }
+    }
+  }
 }
